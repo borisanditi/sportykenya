@@ -21,7 +21,10 @@ export const metadata: Metadata = {
   title: "SportyKenya - The #1 Source for Kenyan Sports News",
   description: "Get the latest breaking news, scores, and updates on Kenyan and International sports.",
   verification: {
-    google: "nnuAgu1xxb0O3B6M9oEuZsYKcYzTmgB-4tKIiclhFFI",
+    google: [
+      "nnuAgu1xxb0O3B6M9oEuZsYKcYzTmgB-4tKIiclhFFI",
+      "jX2e571Kb_Py_fF2dhqLncTiuevsOsIlbhw-vDFCBdw",
+    ],
   },
 };
 
